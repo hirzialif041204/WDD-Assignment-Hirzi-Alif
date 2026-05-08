@@ -1,0 +1,127 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+
+  background:
+  linear-gradient(rgba(1,4,15,0.8), rgba(1,4,15,0.8)),
+  url('background\ 3.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  color: white;
+
+  animation: slideRight 0.8s ease;
+}
+
+
+
+
+.slide-right{
+  animation: slideRight 0.8s ease;
+}
+
+@keyframes slideRight{
+  from{
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+header{
+  width: 100%;
+  padding: 25px 8%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  backdrop-filter: blur(10px);
+
+  background: rgba(255,255,255,0.03);
+
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+  font-weight: 700;
+}
+
+nav{
+  display: flex;
+  gap: 25px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+}
+
+nav a.active,
+nav a:hover{
+  color: #7d92ff;
+}
+
+
+
+
+.contact{
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box{
+  padding: 50px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  text-align: center;
+
+  backdrop-filter: blur(15px);
+}
+
+.box h1{
+  margin-bottom: 30px;
+}
+
+.info{
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.footer{
+  position: absolute;
+  bottom: 15px;
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 13px;
+
+  color: rgba(255,255,255,0.6);
+
+  letter-spacing: 1px;
+}
